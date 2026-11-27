@@ -4,7 +4,7 @@
   "html_head": "<link rel=\"canonical\" href=\"https://nightwincasinos.co.uk/en-gb/\">\n<link rel=\"alternate\" href=\"https://nightwincasinos.co.uk/\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://nightwincasinos.co.uk/en-gb/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://nightwincasinos.co.uk/\" hreflang=\"x-default\">\n<meta property=\"og:locale\" content=\"en\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Nightwin Casino: Games, Bonuses for player UK\">\n<meta property=\"og:description\" content=\"Join Nightwin Casino UK for certified video slots, live dealer tables, and sports betting. Claim GBP bonuses, fast withdrawals from £10, and 24/7 support.\">\n<meta property=\"og:url\" content=\"https://nightwincasinos.co.uk/\">\n<meta property=\"og:site_name\" content= \"Nightwin Casino\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Nightwin Casino: Games, Bonuses for player UK\">\n<meta name=\"twitter:description\" content=\"Join Nightwin Casino UK for certified video slots, live dealer tables, and sports betting. Claim GBP bonuses, fast withdrawals from £10, and 24/7 support.\">",
   "template": "tupchiy",
   "language_code": "en",
-  "allow_indexing": true,
+  "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -576,8 +576,8 @@
     }
   ],
   "url": "nightwincasinos.co.uk",
-  "_generated_at": "2026-11-27T17:33:41.281Z",
+  "_generated_at": "2026-11-27T18:58:50.607Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-27T17:33:41.915Z",
-  "_deploy_trigger": "fdzbji"
+  "_last_deploy": "2026-11-27T18:58:51.239Z",
+  "_deploy_trigger": "fhkrh"
 }
