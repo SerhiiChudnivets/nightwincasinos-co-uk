@@ -3,6 +3,7 @@ import Head from 'next/head'
 import { GetStaticPaths, GetStaticProps } from 'next'
 import fs from 'fs'
 import path from 'path'
+import { getImageSize } from '../templates/imageSize'
 
 import DefaultTemplate from '../templates/DefaultTemplate'
 import BlogTemplate from '../templates/BlogTemplate'
@@ -120,7 +121,10 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
     )
   )
 
+  const logoSize = await getImageSize(data.logo, data)
+
   const site = {
+    logo_size: logoSize,
     name: data.name,
     url: data.url,
     site_name: data.site_name,
